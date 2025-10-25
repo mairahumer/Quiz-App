@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <div class="quiz-container card shadow-lg my-5">
+   
+    <header class="quiz-header">
+      <h1>Test Your Knowledge!</h1>
+      <p class="subtitle">Ready for the quiz? Let’s start and see how many you can get right.</p>
+    </header>
+
+    <div id="quiz-body">
+      <div id="quiz-header">
+        <h2 id="question" class="card-title">Question text will go here</h2>
+        <div id="progress" class="text-muted mb-3">Question x of y</div>
+      </div>
+
+      <div id="options-container"></div>
+
+
+      <!-- <button class="option-btn btn btn-outline-primary w-100 text-start mb-2">Option text</button> -->
+
+      <button id="next-btn" class="btn hide">Next Question</button>
+
+      
+    </div>
+    
+
+    <div id="result-container" class="hide">
+      <h2 class="result-title">Your Score</h2>
+      <p class="result-text">You answered <span id="score">0</span> out of <span id="total">0</span> questions correctly.</p>
+      <button id="restart-btn" class="btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
